@@ -27,7 +27,7 @@ and API key, and `/reload-plugins` to connect. Run `/mcp` to check that `tdb` is
 
 **Claude Desktop:** download `tdb.mcpb` from the
 [latest release](https://github.com/tdb-project/tdb-connectors/releases/latest) and open it
-to install. Then enter your server URL and API key in Settings → Extensions → The Data-Bridge
+to install. Then enter your server URL and API key in Settings → Desktop app → Extensions (older versions: Settings → Extensions) → The Data-Bridge
 (TDB).
 
 With TDB Enterprise at a public HTTPS address, claude.ai and Claude Desktop can instead add
